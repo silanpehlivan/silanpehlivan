@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://www.linkedin.com/in/silanpehlivan"><img src="./assets/svg/hero.svg" width="100%" alt="Şilan Pehlivan, bilgisayar mühendisi. Siber güvenlik ve yapay zekâ. Güvenlik ve kurumsal BT süreçlerini yapay zekâyla izlenebilir hâle getiriyorum. LinkedIn: linkedin.com/in/silanpehlivan" /></a>
+<a href="https://www.linkedin.com/in/silanpehlivan"><img src="./assets/svg/hero.svg" width="100%" alt="Şilan Pehlivan, bilgisayar mühendisi. Siber güvenlik ve yapay zekâ. Siber güvenlik problemlerine yapay zekâyla uygulanabilir çözümler geliştiriyorum. LinkedIn: linkedin.com/in/silanpehlivan" /></a>
 
 <p>
 <a href="https://www.linkedin.com/in/silanpehlivan"><img src="./assets/svg/link-linkedin.svg" width="24%" alt="LinkedIn — in/silanpehlivan" /></a>
@@ -13,10 +13,10 @@
 
 ## Neler yapabilirim
 
-- **Siber güvenlik izleme:** Kurumsal ağ trafiğinde ve endüstriyel sistem (OT) verilerinde derin öğrenme modelleriyle anormal davranışları tespit eder, olaylara müdahaleyi otomatikleştiririm.
-- **Makine öğrenmesi uygulamaları:** Oltalama tespiti, kriptoanaliz ve görüntü sınıflandırma gibi problemlerde veriyi hazırlar, modeli eğitir ve sonucu kullanılabilir bir web uygulamasına dönüştürürüm.
-- **Kurumsal BT çözümleri:** Çok şirketli yapılarda BT taleplerini, donanım ve yazılım envanterini, güvenlik olaylarını ve SAP sistemlerini tek panelden izlenebilir kılan platformlar geliştiririm.
-- **Uçtan uca yazılım geliştirme:** Python ve FastAPI ile sunucu tarafını, React ile arayüzü geliştirir; uygulamaları Docker ile kolayca kurulabilir hâle getiririm.
+- **Güvenlik verisinde anomali tespiti:** Ağ trafiği ve endüstriyel sensör verileri üzerinde CNN ve LSTM gibi derin öğrenme modelleri eğiterek olağan dışı davranışları yakalayan sistemler tasarlıyorum. Bu yaklaşımı CYBER-PULSE projesinde uyguluyorum.
+- **Modeli kullanılabilir bir ürüne dönüştürme:** Veriyi hazırlama, model eğitme ve sonuçları değerlendirme adımlarının ardından modeli FastAPI, Flask veya Streamlit ile herkesin kullanabileceği bir uygulamaya çeviriyorum. PhishGuard ML, AI Cryptanalyst ve Müşteri Terk Analizi bu sürecin açık kaynak örnekleridir.
+- **Kurumsal ihtiyaca yönelik platformlar:** Çok şirketli yapılarda BT taleplerini, envanteri ve güvenlik olaylarını tek ekranda toplayan HoldingOps platformunu geliştiriyorum.
+- **Uçtan uca geliştirme:** Sunucu tarafını Python ile, arayüzü React ve TypeScript ile yazıyor; veri katmanında SQL Server ve PostgreSQL kullanıyorum.
 
 ## Seçili projeler
 
@@ -38,6 +38,12 @@
 <a href="https://github.com/silanpehlivan/road_damage_detection_app"><img src="./assets/svg/other-01.svg" width="32%" alt="Road Damage AI: RDD2022 verisiyle eğitilmiş CNN modelleriyle yol bozukluğu ve çukur tespiti." /></a>
 <a href="https://github.com/silanpehlivan/FlowerProject"><img src="./assets/svg/other-02.svg" width="32%" alt="Flower Classifier: TensorFlow Flowers verisinde 5 sınıflı çiçek türü tanıma; MobileNetV2 özellikleri, SVM ve web arayüzü." /></a>
 <a href="https://github.com/silanpehlivan/HeroScript"><img src="./assets/svg/other-03.svg" width="32%" alt="HeroScript: Oyun senaryolarıyla programlama kavramlarını öğreten dil ve tarayıcı IDE'si." /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/silanpehlivan/Musteri_Terk_Analizi_Projesi"><img src="./assets/svg/other-04.svg" width="32%" alt="Müşteri Terk Analizi: Telekom müşterilerinde terk riskini LightGBM, MLP ve stacking yaklaşımıyla tahmin eden, Flask tabanlı web paneli." /></a>
+<a href="https://github.com/silanpehlivan/KiraTahmini_Projesi"><img src="./assets/svg/other-05.svg" width="32%" alt="İstanbul Kira Tahmini: Konum ve bina özelliklerinden kira fiyatını Random Forest, XGBoost ve CatBoost modellerini birleştirerek tahmin eden uygulama." /></a>
+<a href="https://github.com/silanpehlivan/CodeNight_Projesi-main"><img src="./assets/svg/other-06.svg" width="32%" alt="CampuSupport: Kampüs sorunlarını rol tabanlı ticket akışlarıyla yöneten, yapay zekâ ile kategori ve öncelik önerisi sunan destek sistemi." /></a>
 </p>
 
 ## Projelerimde kullandığım teknolojiler
