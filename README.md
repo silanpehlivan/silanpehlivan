@@ -1,80 +1,77 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Şilan Pehlivan — Siber Güvenlik ve Yapay Zekâ" width="100%" />
+<img src="./assets/svg/hero.svg" width="100%" alt="Şilan Pehlivan — Bilgisayar Mühendisi · Siber Güvenlik &amp; Yapay Zekâ. Güvenlik ve BT operasyonlarını yapay zekâyla izlenebilir ve yönetilebilir hale getiriyorum." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3500&pause=1600&color=22D3EE&center=true&vCenter=true&width=760&height=55&lines=Siber+g%C3%BCvenlik+ve+yapay+zek%C3%A2+odakl%C4%B1+projeler;Veriden+modele%2C+modelden+uygulamaya" alt="Siber güvenlik ve yapay zekâ odaklı projeler" />
-
-Bilgisayar mühendisliği eğitimimi güvenlik analizi, makine öğrenmesi ve uygulama geliştirme projeleriyle birleştiriyorum.
-
-[![Security](https://img.shields.io/badge/CYBERSECURITY-0891b2?style=for-the-badge)](#seçili-projeler)
-[![AI](https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-7c3aed?style=for-the-badge)](#seçili-projeler)
-[![Software](https://img.shields.io/badge/SOFTWARE_ENGINEERING-2563eb?style=for-the-badge)](https://github.com/silanpehlivan?tab=repositories)
+<p>
+<a href="https://www.linkedin.com/in/silanpehlivan"><b>LinkedIn'den iletişime geçin</b></a> &nbsp;·&nbsp;
+<a href="https://www.kaggle.com/silanphlvn">Kaggle</a> &nbsp;·&nbsp;
+<a href="#seçili-projeler">Projeler</a> &nbsp;·&nbsp;
+<a href="https://github.com/silanpehlivan?tab=repositories">Tüm depolar</a>
+</p>
 
 </div>
 
+## Neler yapabilirim
+
+- **Güvenlik izleme ve anomali tespiti:** IT/OT verisinde derin öğrenmeyle anomali yakalama, olay müdahalesini otomatikleştirme.
+- **Makine öğrenmesiyle karar desteği:** oltalama tespiti, kriptoanaliz ve görüntü işleme modellerini uçtan uca uygulamaya dönüştürme.
+- **Kurumsal BT platformları:** ITSM, varlık yönetimi, SOC ve SAP izlemeyi çok şirketli yapılar için tek panelde birleştirme.
+
 ## Seçili projeler
 
-<table>
-<tr>
-<td width="50%">
-<h3>🛡️ CYBER-PULSE</h3>
-<p>IT/OT izleme, yapay zekâ ile anomali analizi ve güvenlik olaylarına müdahaleyi birleştiren platform.</p>
-<p><code>Python</code> <code>FastAPI</code> <code>AI / SOAR</code></p>
-<a href="https://github.com/silanpehlivan/CYBER-PULSE">Projeyi keşfet →</a>
-<p><sub>Özel depo · Geliştirme aşamasında</sub></p>
-</td>
-<td width="50%">
-<h3>🏢 HoldingOps</h3>
-<p>Çok şirketli yapılar için BT operasyonları, güvenlik izleme ve AI destekli karar yönetimi.</p>
-<p><code>Python</code> <code>React / TypeScript</code> <code>AI / RAG</code></p>
-<a href="https://github.com/silanpehlivan/HoldingOps">Projeyi keşfet →</a>
-<p><sub>Özel depo · Geliştirme aşamasında</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<h3>🛡️ PhishGuard ML</h3>
-<p>URL risk göstergelerini makine öğrenmesiyle birleştiren oltalama analizi prototipi.</p>
-<p><code>Python</code> <code>FastAPI</code> <code>React</code></p>
-<a href="https://github.com/silanpehlivan/PhishGuard-ML">Projeyi keşfet →</a>
-</td>
-<td width="50%">
-<h3>🔐 AI Cryptanalyst</h3>
-<p>Şifreli metinler için algoritma tahmini, istatistiksel analiz ve çözümleme araçları.</p>
-<p><code>Python</code> <code>Streamlit</code> <code>Machine Learning</code></p>
-<a href="https://github.com/silanpehlivan/AI-Cryptanalyst">Projeyi keşfet →</a>
-</td>
-</tr>
-<tr>
-<td width="50%">
-<h3>🌿 Flower Classifier</h3>
-<p>MobileNetV2 özellikleri ve SVM ile fotoğraftan çiçek sınıflandırma.</p>
-<p><code>TensorFlow</code> <code>Flask</code> <code>Computer Vision</code></p>
-<a href="https://github.com/silanpehlivan/FlowerProject">Projeyi keşfet →</a>
-</td>
-<td width="50%">
-<h3>⚡ HeroScript</h3>
-<p>Oyun senaryolarıyla programlama kavramlarını keşfetmek için mini dil ve tarayıcı IDE’si.</p>
-<p><code>Language Design</code> <code>Browser IDE</code></p>
-<a href="https://github.com/silanpehlivan/HeroScript">Projeyi keşfet →</a>
-</td>
-</tr>
-</table>
+<a href="https://www.linkedin.com/in/silanpehlivan"><img src="./assets/svg/project-01.svg" width="100%" alt="01 · HoldingOps — Çok şirketli yapılar için BT operasyonları, güvenlik izleme ve AI destekli karar yönetimi. Python, React / TypeScript, AI / RAG. Özel depo; demo için LinkedIn üzerinden iletişime geçin." /></a>
+
+<a href="https://www.linkedin.com/in/silanpehlivan"><img src="./assets/svg/project-02.svg" width="100%" alt="02 · CYBER-PULSE — IT/OT izleme, yapay zekâ ile anomali analizi ve güvenlik olaylarına müdahaleyi birleştiren platform. Python, FastAPI, PostgreSQL, CNN · LSTM. Özel depo; demo için LinkedIn üzerinden iletişime geçin." /></a>
+
+<p align="center"><sub>HoldingOps ve CYBER-PULSE özel depolardır · Geliştirme aşamasında · Demo için <a href="https://www.linkedin.com/in/silanpehlivan">LinkedIn</a> üzerinden ulaşabilirsiniz</sub></p>
+
+<a href="https://github.com/silanpehlivan/PhishGuard-ML"><img src="./assets/svg/project-03.svg" width="100%" alt="03 · PhishGuard ML — URL ve web sitesi özelliklerini makine öğrenmesiyle inceleyerek oltalama riskini değerlendiren sistem. Python, FastAPI, React." /></a>
+
+<a href="https://github.com/silanpehlivan/AI-Cryptanalyst"><img src="./assets/svg/project-04.svg" width="100%" alt="04 · AI Cryptanalyst — Caesar, Vigenère, XOR ve Base64 çözücüleri; entropi, IC analizi ve ML tabanlı algoritma tahmini. Python, Streamlit, Machine Learning." /></a>
+
+<p align="center"><sub>Proje ekranlarındaki görüntüler temsilidir / örnek veridir; ölçülmüş sonuç değildir.</sub></p>
+
+## Diğer çalışmalar
+
+<p align="center">
+<a href="https://github.com/silanpehlivan/road_damage_detection_app"><img src="./assets/svg/other-01.svg" width="32%" alt="Road Damage AI — RDD2022 ile eğitilmiş CNN modelleriyle yol bozukluğu ve çukur tespiti." /></a>
+<a href="https://github.com/silanpehlivan/FlowerProject"><img src="./assets/svg/other-02.svg" width="32%" alt="Flower Classifier — TensorFlow Flowers üzerinde 5 sınıflı çiçek türü tanıma; MobileNetV2 özellikleri ve SVM, web arayüzü." /></a>
+<a href="https://github.com/silanpehlivan/HeroScript"><img src="./assets/svg/other-03.svg" width="32%" alt="HeroScript — Oyun senaryolarıyla programlama kavramlarını keşfetmek için mini dil ve tarayıcı IDE'si." /></a>
+</p>
+
+## Projelerimde kullandığım teknolojiler
+
+<img src="./assets/svg/stack.svg" width="100%" alt="Teknolojiler — Diller: Python, C#, JavaScript, TypeScript, SQL. Yapay zekâ ve veri: TensorFlow, LightGBM, Spark MLlib, Streamlit. Web ve backend: FastAPI, Flask, React, ASP.NET Core. Veritabanı ve altyapı: SQL Server, PostgreSQL, SQLite, Docker, Terraform." />
 
 <div align="center">
 
-**Projelerimde kullandığım teknolojiler**
+<br />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C Sharp](https://img.shields.io/badge/C%23-7c3aed?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-d97706?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-0891b2?style=flat-square&logo=react&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-EF6C00?style=flat-square&logo=tensorflow&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-2563eb?style=flat-square)
+<a href="https://github.com/silanpehlivan?tab=repositories">Tüm projelerime göz at →</a> &nbsp;·&nbsp; <a href="https://nsosyal.com/silan_phlvn">NSosyal</a>
 
-[Tüm projelerime göz at →](https://github.com/silanpehlivan?tab=repositories)
+<br /><br />
 
 <sub>Şilan Pehlivan · Siber güvenlik, yapay zekâ ve yazılım geliştirme</sub>
 
 </div>
+
+<!--
+  ─── Profil vitrini · bakım notları ────────────────────────────────────────
+  • Tüm kartlar ./assets/svg/ altında, saf SVG (script / foreignObject / harici font yok).
+  • Tasarım dili: her proje bir cihaz ön paneli. Solda numara, başlık, iş değeri bandı,
+    2 satır açıklama ve teknoloji tuşları; sağda projenin ekranı, LED durumları ve düğme.
+  • Ekranlara uydurma metrik koyma: gerçek sonuç yoksa "TEMSİLİ" / "ÖRNEK" etiketi kullan.
+  • Özel depolar 404 verir; kartı LinkedIn'e (veya demo videosuna) bağla.
+  • Yeni proje: project-04.svg'yi project-05.svg olarak kopyala; numara, kategori, başlık,
+    bant, açıklama (satır başına ≤ 52 karakter), tuşlar ve ekranı düzenle.
+  • Renkler tek bir 2027 hikâyesi: lavanta-gri zemin #e9e6f2 üzerinde Pantone "Aqua Splash" #85ced1
+    ve "Peaceful Lilac" #c9bfe6 aurorası (sabit); sıcak dokunuşlar Clay #efc7b3 / Maize #f3dd9c.
+    Yazı mürekkep #1f1d36, düğmeler düz mürekkep #2b2846. Ekranlar sade açık yüzey #fbfaff;
+    ekran yazıları derin su yeşili #17616a · derin lila #4f3f94 · kehribar #6a4a0a.
+  • Hareket kuralı: yalnızca içeriği anlatan hareket. CYBER-PULSE sinyal akar, tepe kutuya
+    girince ANOMALİ yanar; PhishGuard URL tarar → sahte parça işaretlenir → risk dolar → sonuç;
+    Cryptanalyst entropi → IC → ML → Caesar seçilir → çözüm yazılır; HoldingOps modülleri tarar.
+    Süs amaçlı hareket ekleme. "Hareketi azalt" ayarında CSS animasyonları durur.
+  • Eski README'ye dönmek için: README.backup.md dosyasını README.md üzerine kopyala.
+  ─────────────────────────────────────────────────────────────────────────
+-->
