@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="272" height="160" viewBox="0 0 272 160" role="img" aria-labelledby="t d">
 <title id="t">Flower Classifier — BİLGİSAYARLI GÖRÜ</title>
-<desc id="d">Flower Classifier: 5 sınıflı çiçek türü tanıma; MobileNetV2 + SVM, web arayüz. Teknoloji: TensorFlow · Flask.</desc>
+<desc id="d">Flower Classifier: 5 sınıflı çiçek türü tanıma; MobileNetV2 + SVM, web arayüzü. Teknoloji: TensorFlow · Flask.</desc>
 <style>
 .s{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Ubuntu,Roboto,Helvetica,Arial,sans-serif}
 .m{font-family:'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace}
@@ -28,7 +28,7 @@
 <circle cx="228" cy="23" r="3" fill="#6a4a0a"/>
 <text x="19" y="66" class="s" font-size="19" fill="#1f1d36" font-weight="800">Flower Classifier</text>
 <text x="20" y="88" class="s" font-size="12" fill="#34314f">5 sınıflı çiçek türü tanıma;</text>
-<text x="20" y="105" class="s" font-size="12" fill="#34314f">MobileNetV2 + SVM, web arayüz.</text>
+<text x="20" y="105" class="s" font-size="12" fill="#34314f">MobileNetV2 + SVM, web arayüzü.</text>
 <rect x="20" y="117" width="132" height="22" rx="5" fill="#c2bad9"/><rect x="20" y="114" width="132" height="22" rx="5" fill="#ffffff" stroke="#c2bad9" stroke-opacity="0.6"/><rect x="23" y="116" width="126" height="13" rx="3" fill="#fff" fill-opacity="0.08"/><text x="86" y="128.6" class="m" font-size="10" fill="#1f1d36" font-weight="700" text-anchor="middle">TensorFlow · Flask</text>
 <circle cx="240" cy="127" r="13" fill="#141228"/><circle cx="240" cy="124" r="13" fill="#2b2846"/><circle cx="240" cy="120" r="7" fill="#fff" fill-opacity="0.12"/>
 <text x="240" y="128.5" class="s" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">→</text>
