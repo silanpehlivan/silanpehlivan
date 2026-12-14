@@ -3,10 +3,10 @@
 <a href="https://www.linkedin.com/in/silanpehlivan"><img src="./assets/svg/hero.svg" width="100%" alt="Şilan Pehlivan, bilgisayar mühendisi. Siber güvenlik ve yapay zekâ. Siber güvenlik problemlerine yapay zekâyla uygulanabilir çözümler geliştiriyorum. LinkedIn: linkedin.com/in/silanpehlivan" /></a>
 
 <p>
-<a href="https://www.linkedin.com/in/silanpehlivan"><img src="./assets/svg/link-linkedin.svg" width="24%" alt="LinkedIn — in/silanpehlivan" /></a>
-<a href="https://www.kaggle.com/silanphlvn"><img src="./assets/svg/link-kaggle.svg" width="24%" alt="Kaggle — silanphlvn" /></a>
-<a href="https://nsosyal.com/silan_phlvn"><img src="./assets/svg/link-nsosyal.svg" width="24%" alt="NSosyal — silan_phlvn" /></a>
-<a href="https://github.com/silanpehlivan?tab=repositories"><img src="./assets/svg/link-github.svg" width="24%" alt="Tüm GitHub depoları: silanpehlivan" /></a>
+<a href="https://www.linkedin.com/in/silanpehlivan"><img src="./assets/svg/link-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+<a href="https://www.kaggle.com/silanphlvn"><img src="./assets/svg/link-kaggle.svg" width="24%" alt="Kaggle" /></a>
+<a href="https://nsosyal.com/silan_phlvn"><img src="./assets/svg/link-nsosyal.svg" width="24%" alt="NSosyal" /></a>
+<a href="https://github.com/silanpehlivan?tab=repositories"><img src="./assets/svg/link-github.svg" width="24%" alt="Tüm GitHub depoları" /></a>
 </p>
 
 </div>
